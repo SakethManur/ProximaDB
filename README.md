@@ -65,8 +65,8 @@ Under the hood, `main.py` separates the engine into clean, thread-safe component
 ### 1. Clone the Repository
 
 ```powershell
-git clone <NEW_REPO_URL>
-cd proximaDB
+git clone https://github.com/SakethManur/ProximaDB.git
+cd ProximaDB
 ```
 
 ### 2. Pull Local AI Models *(Optional — for RAG)*
@@ -230,7 +230,7 @@ self.gen_model = "llama3.2:1b"
 
 ## Author
 
-**Saketh Manur** — `manursaketh@gmail.com`
+**Saketh Manur** — [GitHub](https://github.com/SakethManur/ProximaDB) · `manursaketh@gmail.com`
 
 ## License
 

@@ -7,6 +7,7 @@ search algorithms side-by-side, plus a RAG pipeline powered by a local LLM via O
 
 Author: Saketh Manur
 Email:  manursaketh@gmail.com
+GitHub: https://github.com/SakethManur/ProximaDB
 """
 
 from __future__ import annotations
